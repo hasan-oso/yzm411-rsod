@@ -1,0 +1,6 @@
+data/
+*.zip
+*_son.pt
+*.tmp
+__pycache__/
+.ipynb_checkpoints/
