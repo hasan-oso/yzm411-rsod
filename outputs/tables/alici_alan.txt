@@ -1,0 +1,1 @@
+A derin harita: alıcı alan 78x78 px, adım 16. B sığ dal: alıcı alan 38x38 px, adım 8.
