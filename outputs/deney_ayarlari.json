@@ -1,0 +1,13 @@
+{
+  "input": 640,
+  "epochs": 100,
+  "batch": 8,
+  "optimizer": "AdamW",
+  "lr": 0.0002,
+  "weight_decay": 0.0001,
+  "warmup_iter": 500,
+  "schedule": "cosine",
+  "nms_iou": 0.5,
+  "seed": 411,
+  "init": "kaiming_normal (öznitelik çıkarıcı), torchvision varsayılanı (başlık)"
+}
