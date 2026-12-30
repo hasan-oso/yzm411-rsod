@@ -1,0 +1,17 @@
+{
+  "source": "B",
+  "cfg": {
+    "backbone": "B",
+    "anchors": [
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "sampling": "uniform"
+  },
+  "variable": "anchor boyutları 16-256 -> 8-128",
+  "target": "doğrulamada küçük nesne duyarlılığı",
+  "reason": "küçük nesne duyarlılığı 0.727, diğerleri 0.942"
+}
